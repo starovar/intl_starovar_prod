@@ -1,0 +1,133 @@
+{
+  "Navbar": {
+    "beerCompany": "Starovar",
+    "products": "Products",
+    "packaged": "Packaged",
+    "draft": "Draft",
+    "accessories": "Accessories",
+    "equipment": "Equipment",
+    "business": "Turnkey Business",
+    "stores": "Stores",
+    "company": "About Us",
+    "aboutGroup": "About the Company",
+    "aboutPolicy": "Rules and Policies",
+    "information": "Information",
+    "other": "Other",
+    "about": "About Us",
+    "certificates": "Certificates",
+    "alcoholPolicy": "License",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "aboutCompany": "About Us",
+    "allProducts": "All products",
+
+    "contactActions": {
+      "title": "Contact Us",
+      "call": "Call Us",
+      "viber": "Message on Viber",
+      "whatsapp": "Message on WhatsApp"
+    },
+
+      "footer": {
+    "description": "Starovar is more than beer. It's trust, quality, and soul poured into every drop.",
+    "rights": "Starovar. All rights reserved.",
+    "subscribeTitle": "Get exclusive offers first",
+    "subscribeText": "Subscribe to our newsletter to hear about new products, promotions, and Starovar events.",
+    "subscribePlaceholder": "Your email",
+    "subscribeButton": "Subscribe",
+    "subscribeConsent": "By clicking “Subscribe”, you agree to our",
+    "privacyLink": "privacy policy",
+    "badgeTitle": "Quality Guarantee",
+    "badgeSubtitle": "We care about trust, certification, and natural ingredients.",
+    "licenseConsent": "Review our",
+    "licenseLink": "production license",
+    "badge": {
+      "gmo": "Non-GMO",
+      "quality": "Quality Mark",
+      "natural": "Natural Ingredients",
+      "certified": "Certified",
+      "ukraine": "Made in Ukraine"
+    }
+  },
+
+    "productsList": {
+      "beer": "Beer",
+      "cider": "Cider",
+      "wine": "Wine",
+      "redWine": "Red Wine",
+      "whiteWine": "White Wine",
+      "nonAlcoholic": "Non-Alcoholic",
+      "energy": "Energy Drinks",
+      "shake": "Shake"
+    }
+  },
+
+  "Hero": {
+    "title": "Adler Alliance LLC — Official Distributor of Drinks with Character",
+    "subtitle": "Beer, cider, wine, energy drinks, shakes, non-alcoholic — we distribute taste, style, and trust.",
+    "cta": "Become a Partner",
+    "alt": "Starovar Factory"
+  },
+
+  "Catalog": {
+    "title": "Product Catalog",
+    "beer": "Beer",
+    "beer_desc": "Bottled and draft beer of various styles",
+    "cider": "Cider",
+    "cider_desc": "Apple and pear cider",
+    "wine": "Wine",
+    "wine_desc": "Fruit-based and classic wines",
+    "energy": "Energy Drinks",
+    "energy_desc": "Beverages for an active lifestyle",
+    "shake": "Shake",
+    "shake_desc": "Sweet cocktails and blended drinks",
+    "distribution": "Distribution",
+    "distribution_desc": "Equipment, PET bottles, and packaging accessories"
+  },
+  
+  "Brands": {
+    "title": "Brands"
+  },
+
+  "Stores": {
+    "title": "Brand Stores",
+    "cta": "Learn more"
+  },
+
+    "FAQ": {
+    "title": "Frequently Asked Questions",
+    "question_1": "Where are your stores located?",
+    "answer_1": "Our brand stores are located in Kyiv, Lviv, and Kharkiv.",
+    "question_2": "Can I order online?",
+    "answer_2": "Yes, we accept online orders through our website.",
+    "question_3": "Which brands do you represent?",
+    "answer_3": "We are official distributors of over 20 beer, wine, and energy drink brands."
+  },
+
+    "Delivery": {
+    "title": "Nationwide Logistics",
+    "description": "We deliver all products and equipment to any location across Ukraine — reliably, efficiently, and with full support. From major retail chains to local venues, our logistics are tailored to meet your needs.",
+    "point_delivery": "Delivery across Ukraine",
+    "point_support": "Quality assurance & support",
+    "point_coverage": "Coverage from cities to towns",
+    "badge": "Serving all of Ukraine"
+  },
+
+    "Contact": {
+    "title": "Get in Touch",
+    "name": "Your Name",
+    "phone": "Phone",
+    "email": "Email",
+    "message": "Message or comment",
+    "callback": "I would like to receive a callback",
+    "submit": "Send Request",
+    "sending": "Sending...",
+    "success": "Request sent successfully!",
+    "error": "Error sending request. Please try again.",
+    "nameRequired": "Please enter your name",
+    "phoneRequired": "Please provide a phone number for callback",
+    "emailInvalid": "Please enter a valid email address with @",
+    "messageRequired": "Message cannot be empty"
+  }
+}
